@@ -1,20 +1,20 @@
 {
-  "name": "notbadai_ide",
-  "package": "notbadai_ide",
-  "version": "1.0.0",
-  "title": "مكتبة notbadai_ide للغة APL",
-  "description": "مكتبة notbadai_ide للغة APL. كلمات عربية للغة APL تلف حزمة notbadai_ide.",
-  "entry": "notbadai_ide_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "notbadai_ide"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "notbadai_ide"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-notbadai_ide"
+ "name": "notbadai_ide",
+ "package": "notbadai_ide",
+ "version": "1.0.0",
+ "title": "مكتبة notbadai_ide للغة APL",
+ "description": "مساعد برمجي مدعوم بالذكاء الاصطناعي بأسماء عربية: الإعدادات والنماذج وتطبيق الشيفرة.",
+ "entry": "notbadai_ide_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "notbadai_ide"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "notbadai_ide"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-notbadai_ide"
 }
